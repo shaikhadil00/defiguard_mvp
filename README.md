@@ -1,5 +1,16 @@
 # DeFiGuard - MVP
-This is a minimal MVP for the SIH 2025 DeFiGuard project.
+This is a minimal MVP for the  DeFiGuard project.
+
+A Hybrid AI-Powered Blockchain Fraud Detection System merges forensic rules with machine learning to track transactions, detect fraud patterns, and predict risks. It combines rule-based and AI scores, provides explainable trails, and generates law-enforcement-ready reports for transparent investigations.
+
+The command for Run
+npx hardhat node
+npx hardhat run --network localhost scripts/deploy.js
+npx hardhat run --network localhost scripts/interact.js
+npx hardhat run --network localhost scripts/simulate.js
+npx hardhat run scripts/detectPatterns.js
+npx hardhat run scripts/exportData.js
+
 
 Contents:
 - contracts/: Solidity contract (DeFiGuard.sol)
