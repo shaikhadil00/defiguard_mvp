@@ -5,10 +5,15 @@ A Hybrid AI-Powered Blockchain Fraud Detection System merges forensic rules with
 
 The command for Run
 npx hardhat node
+
 npx hardhat run --network localhost scripts/deploy.js
+
 npx hardhat run --network localhost scripts/interact.js
+
 npx hardhat run --network localhost scripts/simulate.js
+
 npx hardhat run scripts/detectPatterns.js
+
 npx hardhat run scripts/exportData.js
 
 
